@@ -20,7 +20,8 @@
   "type": "commonjs",
   "main": "index.mjs",
   "scripts": {
-    "test": "node index.mjs"
+    "test": "node index.mjs",
+    "start" : "node index.mjs"
   },
   "dependencies": {
     "aws-sdk": "^2.1693.0",
